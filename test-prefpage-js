@@ -1,0 +1,6 @@
+document.addEventListener("DOMContentLoaded", function() {
+    const uidField = document.getElementById("uidField");
+    if (uidField) {
+        console.log("The UID is:", uidField.value);
+    }
+});
